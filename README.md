@@ -49,6 +49,12 @@ python3 scripts/create_kibana_dashboard.py
 ```
 Or import `kibana/soc_phishing_triage_dashboard.ndjson` via **Kibana → Stack Management → Saved Objects → Import**.
 
+## Kibana Dashboard Preview
+
+![SOC Phishing Triage — Overview KPIs and Breakdown](docs/kibana_dashboard_overview.png)
+
+![SOC Phishing Triage — ML Distribution and Alert Queue](docs/kibana_dashboard_queue.jpg)
+
 ### Run Tests
 ```bash
 pytest
