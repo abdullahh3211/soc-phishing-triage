@@ -1,0 +1,103 @@
+{
+  "evaluation": "leave-one-source-out",
+  "best": "linearsvc",
+  "rows": 70454,
+  "results": {
+    "logreg": {
+      "mean_f1": 0.6994,
+      "splits": {
+        "CEAS_08": {
+          "precision": 0.6208,
+          "recall": 0.9973,
+          "f1": 0.7652,
+          "tn": 4012,
+          "fp": 13300,
+          "fn": 59,
+          "tp": 21774
+        },
+        "Enron": {
+          "precision": 0.7939,
+          "recall": 0.6673,
+          "f1": 0.7251,
+          "tn": 13373,
+          "fp": 2418,
+          "fn": 4642,
+          "tp": 9312
+        },
+        "Nazario": {
+          "precision": 1.0,
+          "recall": 0.4367,
+          "f1": 0.6079,
+          "tn": 0,
+          "fp": 0,
+          "fn": 881,
+          "tp": 683
+        }
+      }
+    },
+    "linearsvc": {
+      "mean_f1": 0.7075,
+      "splits": {
+        "CEAS_08": {
+          "precision": 0.654,
+          "recall": 0.9916,
+          "f1": 0.7882,
+          "tn": 5859,
+          "fp": 11453,
+          "fn": 184,
+          "tp": 21649
+        },
+        "Enron": {
+          "precision": 0.7158,
+          "recall": 0.7702,
+          "f1": 0.742,
+          "tn": 11523,
+          "fp": 4268,
+          "fn": 3207,
+          "tp": 10747
+        },
+        "Nazario": {
+          "precision": 1.0,
+          "recall": 0.4207,
+          "f1": 0.5923,
+          "tn": 0,
+          "fp": 0,
+          "fn": 906,
+          "tp": 658
+        }
+      }
+    },
+    "sgd": {
+      "mean_f1": 0.7071,
+      "splits": {
+        "CEAS_08": {
+          "precision": 0.6299,
+          "recall": 0.9957,
+          "f1": 0.7716,
+          "tn": 4536,
+          "fp": 12776,
+          "fn": 93,
+          "tp": 21740
+        },
+        "Enron": {
+          "precision": 0.7756,
+          "recall": 0.6971,
+          "f1": 0.7343,
+          "tn": 12977,
+          "fp": 2814,
+          "fn": 4226,
+          "tp": 9728
+        },
+        "Nazario": {
+          "precision": 1.0,
+          "recall": 0.4444,
+          "f1": 0.6153,
+          "tn": 0,
+          "fp": 0,
+          "fn": 869,
+          "tp": 695
+        }
+      }
+    }
+  }
+}
